@@ -11,7 +11,8 @@
             $imgModal.modal("hide");
         })
 
-        $("body .book-page").on('click', 'img', (evt) => {
+        // The mobile header and page footer also contain navigation icon images.
+        $("body .book-page").on('click', 'article.markdown img', (evt) => {
             let $target = $(evt.target);
 
             $modalImg.prop("src", $target.prop("src"));

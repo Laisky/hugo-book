@@ -1,0 +1,10 @@
+{
+  "name": "hugo-book-browser-tests",
+  "private": true,
+  "scripts": { "test": "node --test tests/image-modal.test.mjs" },
+  "devDependencies": {
+    "bootstrap": "4.6.0",
+    "jquery": "3.5.1",
+    "playwright": "1.65.1"
+  }
+}
