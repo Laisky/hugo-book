@@ -1,0 +1,11 @@
+baseURL = 'http://127.0.0.1/'
+title = 'Image modal regression'
+languageCode = 'en-us'
+[params]
+BookSection = '*'
+BookToC = true
+BookSearch = false
+BookServiceWorker = false
+BookComments = false
+BookRepo = 'https://example.com/wiki'
+BookEditPath = 'edit/main'
